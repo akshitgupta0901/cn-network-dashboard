@@ -1,3 +1,5 @@
+![CI](https://github.com/akshitgupta0901/cn-network-dashboard/actions/workflows/ci.yml/badge.svg)
+
 # Real-Time Network Topology & Health Dashboard
 
 A live LAN topology and health monitor built as a Computer Networks course
